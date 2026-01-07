@@ -1,5 +1,6 @@
-## Hi there 👋
+## Bio:
 
+### I am a B.S. AI student focused on applying machine learning to agriculture and farming. 🌿🐄
 <!--
 **sweet-maria/sweet-maria** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
